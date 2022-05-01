@@ -4,9 +4,8 @@ Welcome to the SuccessCutie wiki!
 TO DO: **FOR THE MONTH OF MAY**
 
 * Limit log in attempts to 3 only. This would prevent **brute force attack**.
- ``_Options:_ If the attemptor reach the limit, his/her IP address will be block for 24 hours.
-            If the attemptor reach the limit, his/her account will be lock (just like in banking account app, if ever you experience that). He/She only can 
-            reactivate it through his/her email account through reset password link.
+ * _Options:_ > If the attemptor reach the limit, his/her IP address will be block for 24 hours.
+              > If the attemptor reach the limit, his/her account will be lock (just like in banking account app, if ever you experience that). He/She only can reactivate it through his/her email account through reset password link.
 * _(Optional)_ Do OTP Verification through **SMS** (highly recommended) or Email when logging in.
 * Do multiple VideoCapture streaming through different cameras. We only just did 1 VideoCapture yet.
 * Sanitize the coding especially the forms to avoid the SQL Injection attack.
