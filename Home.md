@@ -12,7 +12,7 @@ TO DO: **FOR THE MONTH OF MAY**
 * Prevent the **DDoS attack**. (We must research how to do this so we can know how to do it.)
 * Do zooming in or make the video stream clickable to full screen. This will be coded through JS.
 * Check if the URL could be vulnerable to path traversal.
-  Path traversal is when the https://example.com/login?a3hdj9d2k7d-user=admin17pnml53 can be access without the authentication (login) or access the 
+  Path traversal is when the https://example.com/login?a3dj9d7?admin=user17pnml53?pw=ad7sjp9202h1ak57j2 can be access without the authentication (login) or access the 
   specific sensitive directory directly through the URL.
 
 
