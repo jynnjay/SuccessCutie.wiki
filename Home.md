@@ -1,7 +1,7 @@
 Welcome to the SuccessCutie wiki!
 
-
-TO DO:
+ 
+TO DO: **FOR THE MONTH OF MAY**
 
 * Limit log in attempts to 3 only. This would prevent **brute force attack**. 
 * _(Optional)_ Do OTP Verification through **SMS** (highly recommended) or Email when logging in.
